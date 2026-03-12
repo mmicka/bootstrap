@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Brew & Bloom Coffee</title>
+
+    <!-- Bootstrap Core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom Fonts -->
+    <link href="vendor/font-awesome/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    <link href="https://fonts.googleapis.com/css?family=Playfair+Display:400,700|Lato:300,400,700" rel="stylesheet" type="text/css">
+
+    <style>
+        body {
+            font-family: 'Lato', sans-serif;
+            color: #3b2a1a;
+        }
+
+        /* NAV */
+        #mainNav {
+            background-color: #2c1a0e;
+        }
+        #mainNav .navbar-brand {
+            color: #e8c99a;
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            letter-spacing: 1px;
+        }
+        #mainNav .nav > li > a {
+            color: #e8c99a;
+        }
+        #mainNav .nav > li > a:hover {
+            color: #fff;
+        }
+
+        /* HERO */
+        header {
+            background: linear-gradient(rgba(44,26,14,0.7), rgba(44,26,14,0.7)),
+                        url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600') center center / cover no-repeat;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 64px;
+            color: #e8c99a;
+            margin-bottom: 16px;
+        }
+        header p {
+            font-size: 20px;
+            color: #f5e6d0;
+            margin-bottom: 32px;
+            font-weight: 300;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 80px 0;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 40px;
+            color: #2c1a0e;
+            margin-bottom: 12px;
+        }
+        .section-divider {
+            width: 60px;
+            border-top: 3px solid #c8935a;
+            margin: 0 auto 40px;
+        }
+
+        /* ABOUT */
+        #about {
+            background-color: #fdf6ee;
+        }
+        #about p {
+            font-size: 17px;
+            line-height: 1.8;
+            color: #5a3e2b;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        /* MENU */
+        #menu {
+            background-color: #fff;
+        }
+        .menu-card {
+            background: #fdf6ee;
+            border-radius: 8px;
+            padding: 30px 20px;
+            margin-bottom: 24px;
+            border-left: 4px solid #c8935a;
+            transition: transform 0.2s;
+        }
+        .menu-card:hover {
+            transform: translateY(-4px);
+        }
+        .menu-card h4 {
+            font-family: 'Playfair Display', serif;
+            font-size: 22px;
+            color: #2c1a0e;
+            margin-bottom: 6px;
+        }
+        .menu-card p {
+            color: #7a5c3e;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+        .menu-price {
+            font-weight: 700;
+            color: #c8935a;
+            font-size: 18px;
+        }
+
+        /* HOURS */
+        #hours {
+            background-color: #2c1a0e;
+            color: #e8c99a;
+        }
+        #hours .section-title {
+            color: #e8c99a;
+        }
+        #hours .section-divider {
+            border-top-color: #c8935a;
+        }
+        .hours-table {
+            max-width: 400px;
+            margin: 0 auto;
+            font-size: 16px;
+        }
+        .hours-table tr td {
+            padding: 10px 20px;
+            color: #f5e6d0;
+        }
+        .hours-table tr td:last-child {
+            text-align: right;
+            color: #e8c99a;
+            font-weight: 700;
+        }
+
+        /* CONTACT */
+        #contact {
+            background-color: #fdf6ee;
+        }
+        .contact-item {
+            margin-bottom: 24px;
+        }
+        .contact-item i {
+            font-size: 28px;
+            color: #c8935a;
+            margin-bottom: 10px;
+        }
+        .contact-item p {
+            color: #5a3e2b;
+            font-size: 16px;
+            margin: 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #2c1a0e;
+            color: #a07850;
+            text-align: center;
+            padding: 24px;
+            font-size: 14px;
+        }
+
+        /* BTN */
+        .btn-coffee {
+            background-color: #c8935a;
+            color: #fff;
+            border: none;
+            padding: 14px 40px;
+            font-size: 16px;
+            border-radius: 4px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+        .btn-coffee:hover {
+            background-color: #a87440;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+
+    <!-- NAV -->
+    <nav id="mainNav" class="navbar navbar-fixed-top">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-menu">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" href="#page-top">&#9749; Brew &amp; Bloom</a>
+            </div>
+            <div class="collapse navbar-collapse" id="navbar-menu">
+                <ul class="nav navbar-nav navbar-right">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#hours">Hours</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header>
+        <div>
+            <h1>Brew &amp; Bloom</h1>
+            <p>Specialty coffee, good vibes, and a warm place to stay.</p>
+            <a href="#menu" class="btn btn-coffee">See Our Menu</a>
+        </div>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+        <div class="container text-center">
+            <h2 class="section-title">Our Story</h2>
+            <div class="section-divider"></div>
+            <p>
+                Brew &amp; Bloom was born from a simple belief: that a great cup of coffee can make any day better.
+                We source our beans from small, sustainable farms around the world and roast them in-house to bring
+                out every note of flavor. Whether you stop in for a quick espresso or settle in for the afternoon,
+                you're always welcome here.
+            </p>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section id="menu">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Our Menu</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <h4>Espresso</h4>
+                        <p>Rich, bold single or double shot.</p>
+                        <span class="menu-price">$3.00</span>
+                    </div>
+                    <div class="menu-card">
+                        <h4>Cappuccino</h4>
+                        <p>Espresso with steamed milk and a thick foam cap.</p>
+                        <span class="menu-price">$4.50</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <h4>Flat White</h4>
+                        <p>Velvety microfoam poured over a double ristretto.</p>
+                        <span class="menu-price">$4.75</span>
+                    </div>
+                    <div class="menu-card">
+                        <h4>Cold Brew</h4>
+                        <p>Slow-steeped for 18 hours, served over ice.</p>
+                        <span class="menu-price">$5.00</span>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="menu-card">
+                        <h4>Matcha Latte</h4>
+                        <p>Ceremonial-grade matcha with oat milk.</p>
+                        <span class="menu-price">$5.25</span>
+                    </div>
+                    <div class="menu-card">
+                        <h4>Avocado Toast</h4>
+                        <p>Sourdough, smashed avo, chili flakes &amp; lemon.</p>
+                        <span class="menu-price">$8.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOURS -->
+    <section id="hours">
+        <div class="container text-center">
+            <h2 class="section-title">Opening Hours</h2>
+            <div class="section-divider"></div>
+            <table class="hours-table">
+                <tbody>
+                    <tr>
+                        <td>Monday &ndash; Friday</td>
+                        <td>7:00 AM &ndash; 7:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>8:00 AM &ndash; 8:00 PM</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td>9:00 AM &ndash; 5:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <div class="container text-center">
+            <h2 class="section-title">Find Us</h2>
+            <div class="section-divider"></div>
+            <div class="row">
+                <div class="col-md-4 contact-item">
+                    <i class="fa fa-map-marker"></i>
+                    <p>42 Maple Street<br>Brooklyn, NY 11201</p>
+                </div>
+                <div class="col-md-4 contact-item">
+                    <i class="fa fa-phone"></i>
+                    <p>(718) 555-0192</p>
+                </div>
+                <div class="col-md-4 contact-item">
+                    <i class="fa fa-envelope"></i>
+                    <p>hello@brewandbloom.com</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 Brew &amp; Bloom Coffee. All rights reserved.</p>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <!-- Bootstrap Core JavaScript -->
+    <script src="vendor/bootstrap/js/bootstrap.min.js"></script>
+
+</body>
+
+</html>
